@@ -1,117 +1,175 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport"
-        content="width=device-width,
-        initial-scale=1.0">
-        <title>Bingo App</title>
-        <link rel="stylesheet" href="style.css">
-        <script src="script.js" defer></script>
-    </head>
+<html lang="en" data-theme="general">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#5b2bd6">
+  <title>Bingo</title>
+  <link rel="preload" href="fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></symbol>
+    <symbol id="i-restart" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></symbol>
+    <symbol id="i-shrink" viewBox="0 0 24 24"><path d="M8 3v3a2 2 0 0 1-2 2H3"/><path d="M21 8h-3a2 2 0 0 1-2-2V3"/><path d="M3 16h3a2 2 0 0 1 2 2v3"/><path d="M16 21v-3a2 2 0 0 1 2-2h3"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  </svg>
 
-    <body>
-        <div class="bingo">
-            <div class="header-area">
-                <h1 class="welcome">B I N G O</h1>
-                <h1 class="num" id="called-number">_ __</h2>
-                <button id="next" class="next">Start</button>
-                <button id="restart" class="restart">Restart</button>
-            </div>
-        <div class="bingo-table">
-            <table border=1 frame="void" rules="row" id="table">
-                <tr>
-                    <th>B</th>
-                    <td>1</td>
-                    <td>2</td>
-                    <td>3</td>
-                    <td>4</td>
-                    <td>5</td>
-                    <td>6</td>
-                    <td>7</td>
-                    <td>8</td>
-                    <td>9</td>
-                    <td>10</td>
-                    <td>11</td>
-                    <td>12</td>
-                    <td>13</td>
-                    <td>14</td>
-                    <td>15</td>
-                </tr>
-                <tr>
-                    <th>I</th>
-                    <td>16</td>
-                    <td>17</td>
-                    <td>18</td>
-                    <td>19</td>
-                    <td>20</td>
-                    <td>21</td>
-                    <td>22</td>
-                    <td>23</td>
-                    <td>24</td>
-                    <td>25</td>
-                    <td>26</td>
-                    <td>27</td>
-                    <td>28</td>
-                    <td>29</td>
-                    <td>30</td>
-                </tr>
-                <tr>
-                    <th>N</th>
-                    <td>31</td>
-                    <td>32</td>
-                    <td>33</td>
-                    <td>34</td>
-                    <td>35</td>
-                    <td>36</td>
-                    <td>37</td>
-                    <td>38</td>
-                    <td>39</td>
-                    <td>40</td>
-                    <td>41</td>
-                    <td>42</td>
-                    <td>43</td>
-                    <td>44</td>
-                    <td>45</td>
-                </tr>
-                <tr>
-                    <th>G</th>
-                    <td>46</td>
-                    <td>47</td>
-                    <td>48</td>
-                    <td>49</td>
-                    <td>50</td>
-                    <td>51</td>
-                    <td>52</td>
-                    <td>53</td>
-                    <td>54</td>
-                    <td>55</td>
-                    <td>56</td>
-                    <td>57</td>
-                    <td>58</td>
-                    <td>59</td>
-                    <td>60</td>
-                </tr>
-                <tr>
-                    <th>O</th>
-                    <td>61</td>
-                    <td>62</td>
-                    <td>63</td>
-                    <td>64</td>
-                    <td>65</td>
-                    <td>66</td>
-                    <td>67</td>
-                    <td>68</td>
-                    <td>69</td>
-                    <td>70</td>
-                    <td>71</td>
-                    <td>72</td>
-                    <td>73</td>
-                    <td>74</td>
-                    <td>75</td>
-                </tr>
-            </table>
+  <canvas class="sky" id="sky" aria-hidden="true"></canvas>
+
+  <div class="app">
+    <header class="top">
+      <h1 class="wordmark" aria-label="Bingo">
+        <span class="mini b-B" aria-hidden="true">B</span><span class="mini b-I" aria-hidden="true">I</span><span class="mini b-N" aria-hidden="true">N</span><span class="mini b-G" aria-hidden="true">G</span><span class="mini b-O" aria-hidden="true">O</span>
+      </h1>
+      <div class="top-actions">
+        <p class="tally" id="tally"><strong id="tally-count">0</strong><span> of 75 called</span></p>
+        <button class="icon-btn" id="fullscreen" type="button" aria-label="Full screen" title="Full screen (F)">
+          <svg class="ico"><use href="#i-expand"/></svg>
+        </button>
+        <button class="icon-btn" id="open-settings" type="button" aria-label="Settings" title="Settings (S)">
+          <svg class="ico"><use href="#i-settings"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <section class="stage" aria-label="Current call">
+      <div class="host">
+        <h2 class="gathering" id="gathering" dir="auto">Family Bingo Night</h2>
+        <div class="controls">
+          <button class="btn btn-draw" id="draw" type="button" data-impeccable-ignore="hard-offset-shadow" title="Draw (Space)">
+            <span class="btn-label" id="draw-label">Start game</span>
+          </button>
+          <div class="controls-row">
+            <button class="btn btn-soft" id="undo" type="button" title="Undo (U)" disabled>
+              <svg class="ico"><use href="#i-undo"/></svg><span>Undo</span>
+            </button>
+            <button class="btn btn-soft" id="restart" type="button" title="Restart (R)" disabled>
+              <svg class="ico"><use href="#i-restart"/></svg><span>Restart</span>
+            </button>
+          </div>
         </div>
-    </div>
-    </body>
+      </div>
+
+      <div class="ball-well">
+        <div class="ball is-idle" id="ball" data-col="">
+          <div class="ball-face">
+            <span class="ball-letter" id="ball-letter">BINGO</span>
+            <span class="ball-number" id="ball-number">?</span>
+          </div>
+        </div>
+        <div class="ball-shadow" aria-hidden="true"></div>
+        <p class="ball-caption" id="ball-caption">Press <strong>Start game</strong> to draw the first ball</p>
+      </div>
+
+      <div class="recent" id="recent-wrap">
+        <p class="recent-title">Last called</p>
+        <ol class="recent-list" id="recent" aria-label="Recently called numbers"></ol>
+        <p class="recent-empty" id="recent-empty">Called balls line up here</p>
+      </div>
+    </section>
+
+    <section class="board-wrap" aria-label="Bingo board">
+      <div class="board" id="board" aria-label="Called numbers board"></div>
+    </section>
+  </div>
+
+  <p class="sr-only" id="announcer" aria-live="assertive" aria-atomic="true"></p>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <dialog class="sheet" id="settings" aria-labelledby="settings-title">
+    <form method="dialog" class="sheet-inner" id="settings-form">
+      <header class="sheet-head">
+        <h2 id="settings-title">Settings</h2>
+        <button class="icon-btn icon-btn-dark" value="close" aria-label="Close settings">
+          <svg class="ico"><use href="#i-close"/></svg>
+        </button>
+      </header>
+
+      <div class="sheet-body">
+        <fieldset class="group">
+          <legend>Theme</legend>
+          <div class="themes">
+            <label class="theme-tile">
+              <input type="radio" name="theme" value="nye">
+              <span class="swatch swatch-nye" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="tile-name">New Year's Eve</span>
+            </label>
+            <label class="theme-tile">
+              <input type="radio" name="theme" value="christmas">
+              <span class="swatch swatch-christmas" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="tile-name">Christmas</span>
+            </label>
+            <label class="theme-tile">
+              <input type="radio" name="theme" value="general">
+              <span class="swatch swatch-general" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="tile-name">Game night</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="group">
+          <label class="field-label" for="gathering-input">Gathering name</label>
+          <input class="field" id="gathering-input" name="gathering" type="text" maxlength="60" dir="auto" autocomplete="off" placeholder="Christmas Gathering">
+          <p class="hint">Shown above the controls. Leave it empty to use the theme's name.</p>
+        </div>
+
+        <fieldset class="group">
+          <legend>Drawing</legend>
+          <label class="switch-row">
+            <span><strong>Drumroll before each ball</strong><small>A short tumble of numbers before the reveal</small></span>
+            <input type="checkbox" role="switch" name="suspense">
+          </label>
+        </fieldset>
+
+        <fieldset class="group">
+          <legend>Screen</legend>
+          <label class="switch-row">
+            <span><strong>Last called strip</strong><small>Helps late arrivals catch up</small></span>
+            <input type="checkbox" role="switch" name="recent">
+          </label>
+          <div class="sub" id="recent-sub">
+            <label class="field-label" for="recent-count">Balls to show</label>
+            <select class="field field-short" id="recent-count" name="recentCount">
+              <option value="3">3</option>
+              <option value="5">5</option>
+              <option value="7">7</option>
+            </select>
+          </div>
+          <label class="switch-row">
+            <span><strong>Background animation</strong><small>Confetti, snow or bubbles, by theme</small></span>
+            <input type="checkbox" role="switch" name="sky">
+          </label>
+        </fieldset>
+
+        <fieldset class="group">
+          <legend>Controls</legend>
+          <label class="switch-row">
+            <span><strong>Keyboard shortcuts</strong><small>Space draw · U undo · R restart · F full screen · S settings</small></span>
+            <input type="checkbox" role="switch" name="keys">
+          </label>
+        </fieldset>
+      </div>
+
+      <footer class="sheet-foot">
+        <button class="btn btn-primary" value="close" data-impeccable-ignore="hard-offset-shadow">Done</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <dialog class="sheet sheet-small" id="confirm" aria-labelledby="confirm-title">
+    <form method="dialog" class="sheet-inner">
+      <h2 id="confirm-title">Start a new game?</h2>
+      <p class="confirm-text" id="confirm-text">This clears all called numbers from the board.</p>
+      <footer class="sheet-foot">
+        <button class="btn btn-ghost" value="cancel">Keep playing</button>
+        <button class="btn btn-danger" value="restart" data-impeccable-ignore="hard-offset-shadow">Clear the board</button>
+      </footer>
+    </form>
+  </dialog>
+</body>
 </html>

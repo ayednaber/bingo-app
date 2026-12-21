@@ -27,7 +27,7 @@ Started as the family's New Year's Eve tradition and is now used for other gathe
 - No spoken call-outs: the family tried reading calls aloud and chose to remove it; the caller announces numbers themselves.
 - Three themes: New Year's Eve, Christmas, General.
 - Custom gathering name shown near the board (e.g. "Christmas Gathering at X").
-- Vanilla HTML, CSS and JavaScript; runs by opening index.html, no build step or server. The improved app lives in `bingo-app-improved/`; the original stays untouched.
+- Vanilla HTML, CSS and JavaScript; runs by opening index.html, no build step or server. The app lives at the repo root (served by GitHub Pages); the original version is kept in `classic/`.
 
 ## Brand Commitments
 Name: Bingo (the original page reads "B I N G O"). No other binding identity.
