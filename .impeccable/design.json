@@ -1,0 +1,1152 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-21T12:29:17+00:00",
+  "title": "Design System: Bingo",
+  "extensions": {
+    "colorMeta": {
+      "column-b-sky": {
+        "role": "primary",
+        "displayName": "Column Sky",
+        "canonical": "#3cb4ff",
+        "tonalRamp": [
+          "#000d18",
+          "#022941",
+          "#0d4a6e",
+          "#176c9f",
+          "#2791d2",
+          "#6ab7ed",
+          "#a6d8fd",
+          "#e0f1fe"
+        ],
+        "purpose": "B column sphere colour."
+      },
+      "column-b-deep": {
+        "role": "primary",
+        "displayName": "Sky Deep",
+        "canonical": "#0b6aa8",
+        "tonalRamp": [
+          "#000c1a",
+          "#032944",
+          "#024876",
+          "#196ba5",
+          "#498fc8",
+          "#7cb4e5",
+          "#aad7fe",
+          "#e1f1ff"
+        ],
+        "purpose": "B sphere rim and disc letter."
+      },
+      "column-i-coral": {
+        "role": "primary",
+        "displayName": "Column Coral",
+        "canonical": "#ff5c78",
+        "tonalRamp": [
+          "#1e0005",
+          "#4d0317",
+          "#83022b",
+          "#b81d45",
+          "#de5169",
+          "#fb8593",
+          "#febdc2",
+          "#fee8ea"
+        ],
+        "purpose": "I column sphere colour."
+      },
+      "column-i-deep": {
+        "role": "primary",
+        "displayName": "Coral Deep",
+        "canonical": "#b81d3e",
+        "tonalRamp": [
+          "#1f0003",
+          "#4e0113",
+          "#810e28",
+          "#b52741",
+          "#db5665",
+          "#f8888f",
+          "#fcbfc1",
+          "#ffe8e9"
+        ],
+        "purpose": "I sphere rim and disc letter."
+      },
+      "column-n-pearl": {
+        "role": "primary",
+        "displayName": "Column Pearl",
+        "canonical": "#f3efe8",
+        "tonalRamp": [
+          "#0c0b09",
+          "#282623",
+          "#474540",
+          "#696660",
+          "#8c8983",
+          "#b0ada9",
+          "#d3d1cd",
+          "#f0eeeb"
+        ],
+        "purpose": "N column sphere colour; always ringed."
+      },
+      "column-n-deep": {
+        "role": "primary",
+        "displayName": "Pearl Deep",
+        "canonical": "#6b647a",
+        "tonalRamp": [
+          "#0c0a11",
+          "#282430",
+          "#474252",
+          "#696277",
+          "#8c859a",
+          "#b0abbc",
+          "#d3cedd",
+          "#f0ecf8"
+        ],
+        "purpose": "N sphere rim, disc letter and disc ring."
+      },
+      "column-g-green": {
+        "role": "primary",
+        "displayName": "Column Green",
+        "canonical": "#3bd98a",
+        "tonalRamp": [
+          "#001005",
+          "#012f19",
+          "#0b5330",
+          "#147949",
+          "#24a264",
+          "#63c58d",
+          "#9ae5b6",
+          "#c4ffd9"
+        ],
+        "purpose": "G column sphere colour."
+      },
+      "column-g-deep": {
+        "role": "primary",
+        "displayName": "Green Deep",
+        "canonical": "#0f7f45",
+        "tonalRamp": [
+          "#001004",
+          "#013016",
+          "#0c532c",
+          "#157a43",
+          "#4a9d68",
+          "#7ec092",
+          "#ace0ba",
+          "#d1fbdc"
+        ],
+        "purpose": "G sphere rim and disc letter."
+      },
+      "column-o-orange": {
+        "role": "primary",
+        "displayName": "Column Orange",
+        "canonical": "#ffab2e",
+        "tonalRamp": [
+          "#130800",
+          "#372102",
+          "#603c02",
+          "#8c5903",
+          "#ba7910",
+          "#dca155",
+          "#f8c78d",
+          "#feebd6"
+        ],
+        "purpose": "O column sphere colour."
+      },
+      "column-o-deep": {
+        "role": "primary",
+        "displayName": "Orange Deep",
+        "canonical": "#a85f00",
+        "tonalRamp": [
+          "#150700",
+          "#3b1e00",
+          "#653907",
+          "#93550f",
+          "#ba7838",
+          "#d9a06f",
+          "#f5c79f",
+          "#feebdb"
+        ],
+        "purpose": "O sphere rim and disc letter."
+      },
+      "general-violet": {
+        "role": "secondary",
+        "displayName": "General Violet",
+        "canonical": "#5b2bd6",
+        "tonalRamp": [
+          "#0c012c",
+          "#270868",
+          "#4424a0",
+          "#6340dc",
+          "#8370f7",
+          "#a7a0ff",
+          "#cccbfe",
+          "#ededfe"
+        ],
+        "theme": "general"
+      },
+      "general-orchid": {
+        "role": "secondary",
+        "displayName": "General Orchid",
+        "canonical": "#9a35c9",
+        "tonalRamp": [
+          "#150120",
+          "#3b0551",
+          "#631685",
+          "#8e2fb9",
+          "#b15ddd",
+          "#d08df6",
+          "#e6c0fd",
+          "#f6e9fe"
+        ],
+        "theme": "general"
+      },
+      "general-pink": {
+        "role": "secondary",
+        "displayName": "General Pink",
+        "canonical": "#ff4f8b",
+        "tonalRamp": [
+          "#1d0008",
+          "#4b0320",
+          "#81033b",
+          "#ba0458",
+          "#e1497c",
+          "#fd7fa2",
+          "#fdbdcb",
+          "#ffe8ec"
+        ],
+        "theme": "general"
+      },
+      "general-solid": {
+        "role": "secondary",
+        "displayName": "General Solid",
+        "canonical": "#7c30cf",
+        "tonalRamp": [
+          "#110027",
+          "#33035e",
+          "#561e93",
+          "#7c38cb",
+          "#9d64ee",
+          "#bd96ff",
+          "#d8c6fe",
+          "#f1ebff"
+        ],
+        "theme": "general"
+      },
+      "general-ink": {
+        "role": "secondary",
+        "displayName": "General Ink",
+        "canonical": "#26135c",
+        "tonalRamp": [
+          "#0b0621",
+          "#251f48",
+          "#433b74",
+          "#635aa4",
+          "#857ec7",
+          "#aaa6e3",
+          "#cdcbfd",
+          "#edecfe"
+        ],
+        "theme": "general"
+      },
+      "general-edge": {
+        "role": "secondary",
+        "displayName": "General Edge",
+        "canonical": "#3b1796",
+        "tonalRamp": [
+          "#0b012c",
+          "#24175a",
+          "#41328d",
+          "#604fc4",
+          "#8176e7",
+          "#a6a2f9",
+          "#cbcbfe",
+          "#ecedff"
+        ],
+        "theme": "general"
+      },
+      "general-idle": {
+        "role": "secondary",
+        "displayName": "General Idle",
+        "canonical": "#ffd23f",
+        "tonalRamp": [
+          "#100a00",
+          "#302503",
+          "#544305",
+          "#7c630a",
+          "#a58519",
+          "#caab4e",
+          "#e8cf89",
+          "#feeebf"
+        ],
+        "theme": "general"
+      },
+      "general-idle-deep": {
+        "role": "secondary",
+        "displayName": "General Idle Deep",
+        "canonical": "#c98f00",
+        "tonalRamp": [
+          "#120900",
+          "#342302",
+          "#5b3f01",
+          "#855e02",
+          "#b17f0e",
+          "#d1a65e",
+          "#eecc93",
+          "#feeccf"
+        ],
+        "theme": "general"
+      },
+      "nye-midnight": {
+        "role": "secondary",
+        "displayName": "Nye Midnight",
+        "canonical": "#0a0f36",
+        "tonalRamp": [
+          "#070a1a",
+          "#1e253d",
+          "#3a4365",
+          "#576490",
+          "#7a87b3",
+          "#a1add2",
+          "#c6d0ef",
+          "#e9eefe"
+        ],
+        "theme": "nye"
+      },
+      "nye-indigo": {
+        "role": "secondary",
+        "displayName": "Nye Indigo",
+        "canonical": "#241460",
+        "tonalRamp": [
+          "#090622",
+          "#231f4a",
+          "#403c77",
+          "#5f5ba7",
+          "#817fca",
+          "#a6a6e6",
+          "#cbccfc",
+          "#ecedfe"
+        ],
+        "theme": "nye"
+      },
+      "nye-plum": {
+        "role": "secondary",
+        "displayName": "Nye Plum",
+        "canonical": "#48196b",
+        "tonalRamp": [
+          "#12031f",
+          "#311946",
+          "#543371",
+          "#794f9f",
+          "#9c74c2",
+          "#be9edf",
+          "#dec4fa",
+          "#f3eafe"
+        ],
+        "theme": "nye"
+      },
+      "nye-solid": {
+        "role": "secondary",
+        "displayName": "Nye Solid",
+        "canonical": "#1d1452",
+        "tonalRamp": [
+          "#09071f",
+          "#222145",
+          "#3e3e70",
+          "#5d5e9e",
+          "#8082c2",
+          "#a6a8df",
+          "#cacdf9",
+          "#ecedfe"
+        ],
+        "theme": "nye"
+      },
+      "nye-ink": {
+        "role": "secondary",
+        "displayName": "Nye Ink",
+        "canonical": "#1a1446",
+        "tonalRamp": [
+          "#09081c",
+          "#232241",
+          "#404069",
+          "#5f5f95",
+          "#8283b9",
+          "#a7a9d7",
+          "#cbcdf3",
+          "#ecedfe"
+        ],
+        "theme": "nye"
+      },
+      "nye-accent": {
+        "role": "secondary",
+        "displayName": "Nye Accent",
+        "canonical": "#2c1870",
+        "tonalRamp": [
+          "#0a0524",
+          "#231d4e",
+          "#40397d",
+          "#6058ae",
+          "#827dd2",
+          "#a7a5ec",
+          "#cbccfd",
+          "#ecedfe"
+        ],
+        "theme": "nye"
+      },
+      "nye-gold": {
+        "role": "secondary",
+        "displayName": "Nye Gold",
+        "canonical": "#f6c94c",
+        "tonalRamp": [
+          "#110a00",
+          "#312400",
+          "#564207",
+          "#7d620d",
+          "#a7841b",
+          "#caaa59",
+          "#e8cf90",
+          "#feedc4"
+        ],
+        "theme": "nye"
+      },
+      "nye-gold-deep": {
+        "role": "secondary",
+        "displayName": "Nye Gold Deep",
+        "canonical": "#a8790f",
+        "tonalRamp": [
+          "#120900",
+          "#342302",
+          "#5b3f00",
+          "#835f14",
+          "#ab8131",
+          "#cba86b",
+          "#e9cd9d",
+          "#feeccf"
+        ],
+        "theme": "nye"
+      },
+      "nye-edge": {
+        "role": "secondary",
+        "displayName": "Nye Edge",
+        "canonical": "#b8891c",
+        "tonalRamp": [
+          "#110a00",
+          "#332403",
+          "#594004",
+          "#835f08",
+          "#ab8229",
+          "#cba967",
+          "#e9cd9a",
+          "#feeccd"
+        ],
+        "theme": "nye"
+      },
+      "christmas-pine": {
+        "role": "secondary",
+        "displayName": "Christmas Pine",
+        "canonical": "#0a4430",
+        "tonalRamp": [
+          "#000f08",
+          "#102d21",
+          "#274e3e",
+          "#41725d",
+          "#669580",
+          "#92b8a6",
+          "#bbdaca",
+          "#ddf5e9"
+        ],
+        "theme": "christmas"
+      },
+      "christmas-spruce": {
+        "role": "secondary",
+        "displayName": "Christmas Spruce",
+        "canonical": "#13694a",
+        "tonalRamp": [
+          "#000f07",
+          "#012f1e",
+          "#15513a",
+          "#2c7658",
+          "#56997b",
+          "#86bca2",
+          "#b2ddc7",
+          "#d6f8e7"
+        ],
+        "theme": "christmas"
+      },
+      "christmas-fir": {
+        "role": "secondary",
+        "displayName": "Christmas Fir",
+        "canonical": "#0c5036",
+        "tonalRamp": [
+          "#000f07",
+          "#0b2e1f",
+          "#224f3b",
+          "#3b7359",
+          "#61977c",
+          "#8ebaa3",
+          "#b8dbc8",
+          "#daf6e7"
+        ],
+        "theme": "christmas"
+      },
+      "christmas-solid": {
+        "role": "secondary",
+        "displayName": "Christmas Solid",
+        "canonical": "#0f5a3d",
+        "tonalRamp": [
+          "#000f07",
+          "#072e1e",
+          "#1e503a",
+          "#357457",
+          "#5d987b",
+          "#8bbba2",
+          "#b5dcc7",
+          "#d9f7e6"
+        ],
+        "theme": "christmas"
+      },
+      "christmas-ink": {
+        "role": "secondary",
+        "displayName": "Christmas Ink",
+        "canonical": "#0f3a28",
+        "tonalRamp": [
+          "#020f08",
+          "#152c21",
+          "#2e4d3e",
+          "#49705d",
+          "#6d9380",
+          "#97b7a6",
+          "#bfd8ca",
+          "#e0f4e9"
+        ],
+        "theme": "christmas"
+      },
+      "christmas-cranberry": {
+        "role": "secondary",
+        "displayName": "Christmas Cranberry",
+        "canonical": "#c41f3a",
+        "tonalRamp": [
+          "#1e0003",
+          "#4d0410",
+          "#840420",
+          "#b82037",
+          "#df525c",
+          "#fb8689",
+          "#ffbebd",
+          "#fee9e8"
+        ],
+        "theme": "christmas"
+      },
+      "christmas-edge": {
+        "role": "secondary",
+        "displayName": "Christmas Edge",
+        "canonical": "#7d1024",
+        "tonalRamp": [
+          "#1e0003",
+          "#480e15",
+          "#75262d",
+          "#a44048",
+          "#ca676b",
+          "#e89395",
+          "#ffbebe",
+          "#fee9e8"
+        ],
+        "theme": "christmas"
+      },
+      "christmas-idle-deep": {
+        "role": "secondary",
+        "displayName": "Christmas Idle Deep",
+        "canonical": "#a3142f",
+        "tonalRamp": [
+          "#1f0003",
+          "#4e0110",
+          "#7e1826",
+          "#b0303f",
+          "#d65c63",
+          "#f38c8e",
+          "#fdbfbe",
+          "#ffe8e8"
+        ],
+        "theme": "christmas"
+      },
+      "paper-white": {
+        "role": "neutral",
+        "displayName": "Paper White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262626",
+          "#454545",
+          "#666666",
+          "#898989",
+          "#aeaeae",
+          "#d1d1d1",
+          "#eeeeee"
+        ]
+      },
+      "sheet-ink": {
+        "role": "neutral",
+        "displayName": "Sheet Ink",
+        "canonical": "#1d1433",
+        "tonalRamp": [
+          "#0c0915",
+          "#272337",
+          "#46405b",
+          "#686083",
+          "#8b83a6",
+          "#afa9c7",
+          "#d2cde6",
+          "#efecfe"
+        ]
+      },
+      "sheet-muted": {
+        "role": "neutral",
+        "displayName": "Sheet Muted",
+        "canonical": "#5d5374",
+        "tonalRamp": [
+          "#0c0914",
+          "#282335",
+          "#484059",
+          "#696080",
+          "#8c83a3",
+          "#b1a9c4",
+          "#d3cde3",
+          "#f0ebfd"
+        ]
+      },
+      "sheet-hint": {
+        "role": "neutral",
+        "displayName": "Sheet Hint",
+        "canonical": "#6d6484",
+        "tonalRamp": [
+          "#0c0914",
+          "#282334",
+          "#474158",
+          "#69607f",
+          "#8c84a2",
+          "#b0a9c3",
+          "#d3cde2",
+          "#f0ecfd"
+        ]
+      },
+      "sheet-tint": {
+        "role": "neutral",
+        "displayName": "Sheet Tint",
+        "canonical": "#f1edf7",
+        "tonalRamp": [
+          "#0c0b0d",
+          "#27252a",
+          "#46444a",
+          "#68646c",
+          "#8b878f",
+          "#afacb3",
+          "#d2d0d5",
+          "#efedf2"
+        ]
+      },
+      "sheet-field": {
+        "role": "neutral",
+        "displayName": "Sheet Field",
+        "canonical": "#faf8fd",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#272628",
+          "#464447",
+          "#676569",
+          "#8a888c",
+          "#aeadb0",
+          "#d1d0d3",
+          "#efeef0"
+        ]
+      },
+      "sheet-field-border": {
+        "role": "neutral",
+        "displayName": "Sheet Field Border",
+        "canonical": "#e2dcec",
+        "tonalRamp": [
+          "#0c0a0f",
+          "#28252c",
+          "#47434d",
+          "#686370",
+          "#8b8693",
+          "#b0acb7",
+          "#d2cfd8",
+          "#f0edf4"
+        ]
+      },
+      "sheet-rule": {
+        "role": "neutral",
+        "displayName": "Sheet Rule",
+        "canonical": "#eee9f4",
+        "tonalRamp": [
+          "#0c0a0e",
+          "#28252a",
+          "#47434a",
+          "#68646d",
+          "#8b8790",
+          "#b0acb4",
+          "#d2cfd6",
+          "#f0edf2"
+        ]
+      },
+      "seg-track": {
+        "role": "neutral",
+        "displayName": "Seg Track",
+        "canonical": "#ebe6f2",
+        "tonalRamp": [
+          "#0c0a0e",
+          "#28252b",
+          "#47434b",
+          "#68646e",
+          "#8b8791",
+          "#b0acb4",
+          "#d2cfd6",
+          "#efedf3"
+        ]
+      },
+      "switch-off": {
+        "role": "neutral",
+        "displayName": "Switch Off",
+        "canonical": "#d9d2e5",
+        "tonalRamp": [
+          "#0c0a0f",
+          "#28252d",
+          "#47424f",
+          "#696372",
+          "#8c8696",
+          "#b0abb8",
+          "#d3cfda",
+          "#f0edf5"
+        ]
+      },
+      "danger": {
+        "role": "neutral",
+        "displayName": "Danger",
+        "canonical": "#d92d4b",
+        "tonalRamp": [
+          "#1f0003",
+          "#4e0111",
+          "#820c26",
+          "#bb153a",
+          "#e24e5f",
+          "#fe838a",
+          "#fdbfc0",
+          "#ffe8e8"
+        ]
+      },
+      "danger-edge": {
+        "role": "neutral",
+        "displayName": "Danger Edge",
+        "canonical": "#8f1027",
+        "tonalRamp": [
+          "#1f0003",
+          "#4b0712",
+          "#792029",
+          "#ab3842",
+          "#d06166",
+          "#ee8f90",
+          "#fcbfbe",
+          "#ffe8e8"
+        ]
+      },
+      "warn": {
+        "role": "neutral",
+        "displayName": "Warn",
+        "canonical": "#a3361a",
+        "tonalRamp": [
+          "#1c0200",
+          "#4a0e01",
+          "#772612",
+          "#a74027",
+          "#cc684f",
+          "#ea947f",
+          "#fdc1b1",
+          "#ffe9e3"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "call-number": {
+        "displayName": "Call Number",
+        "purpose": "The drawn number on the call ball."
+      },
+      "call-letter": {
+        "displayName": "Call Letter",
+        "purpose": "Column letter on the call ball disc."
+      },
+      "gathering": {
+        "displayName": "Gathering",
+        "purpose": "The night's gathering name."
+      },
+      "draw-label": {
+        "displayName": "Draw Label",
+        "purpose": "Draw button label."
+      },
+      "board-number": {
+        "displayName": "Board Number",
+        "purpose": "The 75 board chips."
+      },
+      "board-letter": {
+        "displayName": "Board Letter",
+        "purpose": "Letter balls leading board rows and the wordmark."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Soft buttons, tally, recent-strip title."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Ball caption and empty-state hints."
+      },
+      "sheet-title": {
+        "displayName": "Sheet Title",
+        "purpose": "Dialog titles."
+      },
+      "sheet-body": {
+        "displayName": "Sheet Body",
+        "purpose": "Dialog option text."
+      },
+      "sheet-label": {
+        "displayName": "Sheet Label",
+        "purpose": "Dialog group legends and field labels."
+      },
+      "arabic": {
+        "displayName": "Arabic",
+        "purpose": "Right-to-left gathering names and fields."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sphere-shade",
+        "value": "inset 0 calc(var(--u) * -1.2) calc(var(--u) * 2.2) rgba(0,0,0,.28), inset 0 calc(var(--u) * .5) calc(var(--u) * 1) rgba(255,255,255,.35)",
+        "purpose": "Inner volume of the call ball."
+      },
+      {
+        "name": "orb-shade",
+        "value": "inset 0 calc(var(--u) * -.45) calc(var(--u) * .8) rgba(0,0,0,.25), 0 calc(var(--u) * .35) calc(var(--u) * .7) rgba(0,0,0,.2)",
+        "purpose": "Recent orbs."
+      },
+      {
+        "name": "chip-called-shade",
+        "value": "inset 0 calc(var(--u) * -.35) calc(var(--u) * .6) rgba(0,0,0,.22), 0 calc(var(--u) * .2) calc(var(--u) * .45) rgba(0,0,0,.18)",
+        "purpose": "Called board chips."
+      },
+      {
+        "name": "specular",
+        "value": "radial-gradient(circle at 30% 22%, rgba(255,255,255,.95) 0 3.5%, rgba(255,255,255,.45) 9%, rgba(255,255,255,0) 22%)",
+        "purpose": "Gloss dot on every sphere (background layer, not box-shadow)."
+      },
+      {
+        "name": "pressable-edge",
+        "value": "0 calc(var(--u) * .55) 0 var(--edge), 0 calc(var(--u) * 1.2) calc(var(--u) * 2.4) rgba(0,0,0,.22)",
+        "purpose": "Draw button only; compresses on :active."
+      },
+      {
+        "name": "pressable-edge-sheet",
+        "value": "0 4px 0 var(--edge)",
+        "purpose": "Sheet primary (danger uses #8f1027)."
+      },
+      {
+        "name": "sheet-lift",
+        "value": "0 30px 80px rgba(10, 4, 40, .45)",
+        "purpose": "Settings and confirm dialogs."
+      },
+      {
+        "name": "sheet-backdrop",
+        "value": "rgba(12, 6, 36, .55) with backdrop-filter: blur(6px)",
+        "purpose": "Dialog backdrop."
+      },
+      {
+        "name": "toast-lift",
+        "value": "0 calc(var(--u) * .8) calc(var(--u) * 2.4) rgba(0,0,0,.25)",
+        "purpose": "Toast."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline: max(3px, calc(var(--u) * .25)) solid #fff; outline-offset: max(3px, calc(var(--u) * .2))",
+        "purpose": "Caller screen focus; sheets use 3px solid var(--accent)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Every hover, press, sheet, toast and FLIP slide."
+      },
+      {
+        "name": "ease-spring",
+        "value": "cubic-bezier(0.34, 1.56, 0.64, 1)",
+        "purpose": "Draw moment only: disc punch, chip pop, newest orb."
+      },
+      {
+        "name": "ball-lift-out",
+        "value": "260ms cubic-bezier(.55,0,1,.45)",
+        "purpose": "Current ball leaves before a draw."
+      },
+      {
+        "name": "ball-tumble",
+        "value": "~1150ms, number swaps from 55ms decelerating to 150ms",
+        "purpose": "Drumroll before the reveal."
+      },
+      {
+        "name": "ball-drop",
+        "value": "900ms, two-bounce squash keyframes",
+        "purpose": "New ball lands."
+      },
+      {
+        "name": "reveal-punch",
+        "value": "520ms",
+        "purpose": "Ball and disc punch in."
+      },
+      {
+        "name": "fly-to-chip",
+        "value": "480ms cubic-bezier(.45,0,.25,1) arc",
+        "purpose": "Orb flies from the ball to its board chip."
+      },
+      {
+        "name": "chip-pop",
+        "value": "620ms var(--ease-spring), peak scale 1.32",
+        "purpose": "Called chip lights."
+      },
+      {
+        "name": "chip-unpop",
+        "value": "380ms var(--ease-out)",
+        "purpose": "Undo."
+      },
+      {
+        "name": "board-wave",
+        "value": "500ms var(--ease-out), 14ms stagger",
+        "purpose": "Restart."
+      },
+      {
+        "name": "current-ring",
+        "value": "1.8s var(--ease-out) infinite",
+        "purpose": "Current chip pulse; hidden under reduced motion."
+      },
+      {
+        "name": "sheet-in",
+        "value": "320ms var(--ease-out), translateY(24px) scale(.96) to none",
+        "purpose": "Dialog entry."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "all animations and transitions 1ms; JS choreography and particle sky off",
+        "purpose": "prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "landscape",
+        "value": "default; --u: min(1vw, 1.64vh)",
+        "purpose": "16:9 TV layout, no scroll."
+      },
+      {
+        "name": "portrait",
+        "value": "(max-aspect-ratio: 5/4); --u: min(1.6vw, 9px)",
+        "purpose": "Stacked stage, board transposed to B-I-N-G-O columns, page scrolls."
+      }
+    ],
+    "themes": {
+      "general": {
+        "bg": "linear-gradient(135deg, #5b2bd6 0%, #9a35c9 48%, #ff4f8b 100%)",
+        "bgSolid": "#7c30cf",
+        "ink": "#26135c",
+        "accent": "#5b2bd6",
+        "edge": "#3b1796",
+        "chipBg": "rgba(46, 6, 92, .22)",
+        "idle": "#ffd23f",
+        "idleDeep": "#c98f00",
+        "sky": "bubble rings, 26 particles"
+      },
+      "nye": {
+        "bg": "radial-gradient(120% 80% at 85% -10%, rgba(246, 201, 76, 0.28), transparent 55%), linear-gradient(160deg, #0a0f36 0%, #241460 55%, #48196b 100%)",
+        "bgSolid": "#1d1452",
+        "ink": "#1a1446",
+        "accent": "#2c1870",
+        "edge": "#b8891c",
+        "chipBg": "rgba(255, 255, 255, .09)",
+        "idle": "#f6c94c",
+        "idleDeep": "#a8790f",
+        "sky": "gold and pastel confetti, 60 particles"
+      },
+      "christmas": {
+        "bg": "radial-gradient(120% 85% at 85% -15%, rgba(126, 224, 170, 0.22), transparent 55%), linear-gradient(155deg, #0a4430 0%, #13694a 52%, #0c5036 100%)",
+        "bgSolid": "#0f5a3d",
+        "ink": "#0f3a28",
+        "accent": "#c41f3a",
+        "edge": "#7d1024",
+        "chipBg": "rgba(0, 32, 18, .22)",
+        "idle": "#ff5c78",
+        "idleDeep": "#a3142f",
+        "sky": "snow, 90 particles"
+      }
+    },
+    "unit": {
+      "name": "--u",
+      "value": "min(1vw, 1.64vh)",
+      "purpose": "1% of a 16:9 screen width; sizes the whole caller screen."
+    },
+    "particleSky": {
+      "mask": [
+        ".board",
+        ".controls",
+        ".recent-list",
+        ".top-actions"
+      ],
+      "maskFeather": "18px blur, 4px padding",
+      "burstColors": "column colours",
+      "disabledWhen": "sky setting off or prefers-reduced-motion"
+    }
+  },
+  "components": [
+    {
+      "name": "Draw Button",
+      "kind": "button",
+      "refersTo": "button-draw",
+      "description": "The one primary action on the caller screen: white pill standing on the theme edge.",
+      "html": "<div class=\"ds-stage\"><button class=\"ds-btn-draw\">Draw next ball</button></div>",
+      "css": ":host{--u:8px;--B:#3cb4ff;--B-deep:#0b6aa8;--I:#ff5c78;--I-deep:#b81d3e;--N:#f3efe8;--N-deep:#6b647a;--G:#3bd98a;--G-deep:#0f7f45;--O:#ffab2e;--O-deep:#a85f00;--ink:#26135c;--accent:#5b2bd6;--edge:#3b1796;--chip-bg:rgba(46,6,92,.22);--idle:#ffd23f;--idle-deep:#c98f00;--ease-out:cubic-bezier(0.22,1,0.36,1);--ease-spring:cubic-bezier(0.34,1.56,0.64,1);font-family:Fredoka,\"Baloo Bhaijaan 2\",ui-rounded,system-ui,sans-serif}.ds-stage{display:inline-flex;align-items:center;gap:16px;padding:24px;border-radius:20px;background:linear-gradient(135deg,#5b2bd6 0%,#9a35c9 48%,#ff4f8b 100%);color:#fff}.ds-btn-draw{--lift:calc(var(--u)*.55);min-width:calc(var(--u)*24);height:calc(var(--u)*6.2);padding:0 calc(var(--u)*3);border:0;border-radius:999px;font:700 calc(var(--u)*2.3)/1 inherit;font-family:inherit;color:var(--accent);background:#fff;cursor:pointer;box-shadow:0 var(--lift) 0 var(--edge),0 calc(var(--u)*1.2) calc(var(--u)*2.4) rgba(0,0,0,.22);transition:transform .16s var(--ease-out),box-shadow .16s var(--ease-out)}.ds-btn-draw:hover{transform:translateY(calc(var(--u)*-.15));box-shadow:0 calc(var(--lift) + var(--u)*.15) 0 var(--edge),0 calc(var(--u)*1.5) calc(var(--u)*2.6) rgba(0,0,0,.24)}.ds-btn-draw:active{transform:translateY(calc(var(--lift) - var(--u)*.1));box-shadow:0 calc(var(--u)*.1) 0 var(--edge),0 calc(var(--u)*.4) calc(var(--u)*.8) rgba(0,0,0,.2)}.ds-btn-draw:focus-visible{outline:3px solid #fff;outline-offset:3px}"
+    },
+    {
+      "name": "Soft Button",
+      "kind": "button",
+      "refersTo": "button-soft",
+      "description": "Secondary caller actions (Undo, Restart): white veil pill with a stroked icon.",
+      "html": "<div class=\"ds-stage\"><button class=\"ds-btn-soft\"><svg class=\"ds-ico\" viewBox=\"0 0 24 24\"><path d=\"M9 14 4 9l5-5\"/><path d=\"M4 9h10.5a5.5 5.5 0 0 1 0 11H11\"/></svg><span>Undo</span></button><button class=\"ds-btn-soft\" disabled><span>Restart</span></button></div>",
+      "css": ":host{--u:8px;--B:#3cb4ff;--B-deep:#0b6aa8;--I:#ff5c78;--I-deep:#b81d3e;--N:#f3efe8;--N-deep:#6b647a;--G:#3bd98a;--G-deep:#0f7f45;--O:#ffab2e;--O-deep:#a85f00;--ink:#26135c;--accent:#5b2bd6;--edge:#3b1796;--chip-bg:rgba(46,6,92,.22);--idle:#ffd23f;--idle-deep:#c98f00;--ease-out:cubic-bezier(0.22,1,0.36,1);--ease-spring:cubic-bezier(0.34,1.56,0.64,1);font-family:Fredoka,\"Baloo Bhaijaan 2\",ui-rounded,system-ui,sans-serif}.ds-stage{display:inline-flex;align-items:center;gap:16px;padding:24px;border-radius:20px;background:linear-gradient(135deg,#5b2bd6 0%,#9a35c9 48%,#ff4f8b 100%);color:#fff}.ds-btn-soft{display:inline-flex;align-items:center;gap:.45em;height:max(36px,calc(var(--u)*3.8));padding:0 max(14px,calc(var(--u)*1.5));border:0;border-radius:999px;font:600 max(14px,calc(var(--u)*1.35))/1 inherit;font-family:inherit;color:#fff;background:rgba(255,255,255,.17);cursor:pointer;transition:transform .16s var(--ease-out),background-color .2s var(--ease-out)}.ds-btn-soft:hover:not(:disabled){background:rgba(255,255,255,.28);transform:translateY(-1px)}.ds-btn-soft:active:not(:disabled){transform:scale(.96)}.ds-btn-soft:disabled{cursor:not-allowed;color:rgba(255,255,255,.5);background:rgba(255,255,255,.08)}.ds-btn-soft:focus-visible{outline:3px solid #fff;outline-offset:3px}.ds-ico{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}"
+    },
+    {
+      "name": "Icon Button",
+      "kind": "button",
+      "refersTo": "icon-button",
+      "description": "Header buttons (fullscreen, settings): veil circle.",
+      "html": "<div class=\"ds-stage\"><button class=\"ds-icon-btn\" aria-label=\"Settings\"><svg class=\"ds-ico\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1\"/></svg></button></div>",
+      "css": ":host{--u:8px;--B:#3cb4ff;--B-deep:#0b6aa8;--I:#ff5c78;--I-deep:#b81d3e;--N:#f3efe8;--N-deep:#6b647a;--G:#3bd98a;--G-deep:#0f7f45;--O:#ffab2e;--O-deep:#a85f00;--ink:#26135c;--accent:#5b2bd6;--edge:#3b1796;--chip-bg:rgba(46,6,92,.22);--idle:#ffd23f;--idle-deep:#c98f00;--ease-out:cubic-bezier(0.22,1,0.36,1);--ease-spring:cubic-bezier(0.34,1.56,0.64,1);font-family:Fredoka,\"Baloo Bhaijaan 2\",ui-rounded,system-ui,sans-serif}.ds-stage{display:inline-flex;align-items:center;gap:16px;padding:24px;border-radius:20px;background:linear-gradient(135deg,#5b2bd6 0%,#9a35c9 48%,#ff4f8b 100%);color:#fff}.ds-icon-btn{width:max(40px,calc(var(--u)*4));height:max(40px,calc(var(--u)*4));display:grid;place-items:center;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:max(18px,calc(var(--u)*1.7));cursor:pointer;transition:background-color .18s var(--ease-out),transform .18s var(--ease-out)}.ds-icon-btn:hover{background:rgba(255,255,255,.28);transform:translateY(-1px)}.ds-icon-btn:active{transform:scale(.94)}.ds-icon-btn[aria-pressed=\"false\"]{background:rgba(0,0,0,.22);color:rgba(255,255,255,.75)}.ds-icon-btn:focus-visible{outline:3px solid #fff;outline-offset:3px}.ds-ico{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}"
+    },
+    {
+      "name": "Call Ball",
+      "kind": "custom",
+      "refersTo": "call-ball",
+      "description": "Signature: the glossy column-coloured sphere with a white disc showing letter and number.",
+      "html": "<div class=\"ds-stage\"><div class=\"ds-ball ds-col-G\"><div class=\"ds-ball-face\"><span class=\"ds-ball-letter\">G</span><span class=\"ds-ball-number\">52</span></div></div></div>",
+      "css": ":host{--u:8px;--B:#3cb4ff;--B-deep:#0b6aa8;--I:#ff5c78;--I-deep:#b81d3e;--N:#f3efe8;--N-deep:#6b647a;--G:#3bd98a;--G-deep:#0f7f45;--O:#ffab2e;--O-deep:#a85f00;--ink:#26135c;--accent:#5b2bd6;--edge:#3b1796;--chip-bg:rgba(46,6,92,.22);--idle:#ffd23f;--idle-deep:#c98f00;--ease-out:cubic-bezier(0.22,1,0.36,1);--ease-spring:cubic-bezier(0.34,1.56,0.64,1);font-family:Fredoka,\"Baloo Bhaijaan 2\",ui-rounded,system-ui,sans-serif}.ds-stage{display:inline-flex;align-items:center;gap:16px;padding:24px;border-radius:20px;background:linear-gradient(135deg,#5b2bd6 0%,#9a35c9 48%,#ff4f8b 100%);color:#fff}.ds-ball{--ball:calc(var(--u)*17);--c:var(--idle);--c-deep:var(--idle-deep);position:relative;width:var(--ball);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 42%,var(--c) 0 50%,var(--c-deep) 118%);box-shadow:inset 0 calc(var(--u)*-1.2) calc(var(--u)*2.2) rgba(0,0,0,.28),inset 0 calc(var(--u)*.5) calc(var(--u)*1) rgba(255,255,255,.35);transition:transform .52s var(--ease-spring)}.ds-ball:hover{transform:scale(1.04)}.ds-ball::after{content:\"\";position:absolute;inset:0;border-radius:50%;pointer-events:none;background:radial-gradient(circle at 30% 22%,rgba(255,255,255,.95) 0 3.5%,rgba(255,255,255,.45) 9%,rgba(255,255,255,0) 22%),radial-gradient(ellipse 60% 30% at 50% 8%,rgba(255,255,255,.25),rgba(255,255,255,0) 70%)}.ds-col-G{--c:var(--G);--c-deep:var(--G-deep)}.ds-ball-face{position:absolute;inset:19%;border-radius:50%;background:#fff;box-shadow:inset 0 calc(var(--u)*-.35) calc(var(--u)*.7) rgba(0,0,0,.12),0 0 0 calc(var(--u)*.25) rgba(255,255,255,.45);display:grid;place-content:center;justify-items:center;color:var(--ink);line-height:.9}.ds-ball-letter{font-size:calc(var(--ball)*.18);font-weight:700;color:var(--c-deep);letter-spacing:.02em}.ds-ball-number{font-size:calc(var(--ball)*.36);font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-0.03em}"
+    },
+    {
+      "name": "Recent Orb",
+      "kind": "chip",
+      "refersTo": "recent-orb",
+      "description": "Small sphere in the recent-calls strip, with an empty dashed slot.",
+      "html": "<div class=\"ds-stage\"><div class=\"ds-orb ds-col-B\"><div class=\"ds-orb-face\"><b>B</b><span>14</span></div></div><div class=\"ds-orb ds-col-N\"><div class=\"ds-orb-face ds-pearl\"><b>N</b><span>44</span></div></div><div class=\"ds-slot\"></div></div>",
+      "css": ":host{--u:8px;--B:#3cb4ff;--B-deep:#0b6aa8;--I:#ff5c78;--I-deep:#b81d3e;--N:#f3efe8;--N-deep:#6b647a;--G:#3bd98a;--G-deep:#0f7f45;--O:#ffab2e;--O-deep:#a85f00;--ink:#26135c;--accent:#5b2bd6;--edge:#3b1796;--chip-bg:rgba(46,6,92,.22);--idle:#ffd23f;--idle-deep:#c98f00;--ease-out:cubic-bezier(0.22,1,0.36,1);--ease-spring:cubic-bezier(0.34,1.56,0.64,1);font-family:Fredoka,\"Baloo Bhaijaan 2\",ui-rounded,system-ui,sans-serif}.ds-stage{display:inline-flex;align-items:center;gap:16px;padding:24px;border-radius:20px;background:linear-gradient(135deg,#5b2bd6 0%,#9a35c9 48%,#ff4f8b 100%);color:#fff}.ds-orb{--c:var(--N);--c-deep:var(--N-deep);position:relative;width:calc(var(--u)*6);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 50% 42%,var(--c) 0 50%,var(--c-deep) 125%);box-shadow:inset 0 calc(var(--u)*-.45) calc(var(--u)*.8) rgba(0,0,0,.25),0 calc(var(--u)*.35) calc(var(--u)*.7) rgba(0,0,0,.2);transition:transform .2s var(--ease-out)}.ds-orb:hover{transform:translateY(-2px)}.ds-orb::after{content:\"\";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 30% 22%,rgba(255,255,255,.9) 0 4%,rgba(255,255,255,0) 22%)}.ds-col-B{--c:var(--B);--c-deep:var(--B-deep)}.ds-col-N{--c:var(--N);--c-deep:var(--N-deep)}.ds-orb-face{width:66%;aspect-ratio:1;border-radius:50%;background:#fff;display:grid;place-content:center;justify-items:center;line-height:.9;color:var(--ink)}.ds-pearl{box-shadow:0 0 0 max(1.5px,calc(var(--u)*.15)) rgba(107,100,122,.35)}.ds-orb-face b{font-size:calc(var(--u)*1.15);color:var(--c-deep)}.ds-orb-face span{font-size:calc(var(--u)*2.05);font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-0.02em}.ds-slot{width:calc(var(--u)*6);aspect-ratio:1;border-radius:50%;border:max(2px,calc(var(--u)*.2)) dashed rgba(255,255,255,.35)}"
+    },
+    {
+      "name": "Board Chips",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Board tray with a letter ball, uncalled chips, a called chip and the current chip.",
+      "html": "<div class=\"ds-stage\"><div class=\"ds-board\"><span class=\"ds-chip ds-head ds-col-I\">I</span><span class=\"ds-chip\">16</span><span class=\"ds-chip ds-called ds-col-I\">18</span><span class=\"ds-chip\">19</span><span class=\"ds-chip ds-called ds-col-I ds-current\">22</span></div></div>",
+      "css": ":host{--u:8px;--B:#3cb4ff;--B-deep:#0b6aa8;--I:#ff5c78;--I-deep:#b81d3e;--N:#f3efe8;--N-deep:#6b647a;--G:#3bd98a;--G-deep:#0f7f45;--O:#ffab2e;--O-deep:#a85f00;--ink:#26135c;--accent:#5b2bd6;--edge:#3b1796;--chip-bg:rgba(46,6,92,.22);--idle:#ffd23f;--idle-deep:#c98f00;--ease-out:cubic-bezier(0.22,1,0.36,1);--ease-spring:cubic-bezier(0.34,1.56,0.64,1);font-family:Fredoka,\"Baloo Bhaijaan 2\",ui-rounded,system-ui,sans-serif}.ds-stage{display:inline-flex;align-items:center;gap:16px;padding:24px;border-radius:20px;background:linear-gradient(135deg,#5b2bd6 0%,#9a35c9 48%,#ff4f8b 100%);color:#fff}.ds-board{display:flex;gap:calc(var(--u)*.55);padding:calc(var(--u)*1.2);border-radius:calc(var(--u)*2.6);background:rgba(255,255,255,.13)}.ds-chip{--c:var(--I);--c-deep:var(--I-deep);position:relative;width:calc(var(--u)*4.6);height:calc(var(--u)*4.6);display:grid;place-items:center;border-radius:50%;font-size:calc(var(--u)*2);font-weight:500;font-variant-numeric:tabular-nums;color:#fff;background:var(--chip-bg);transition:background-color .25s var(--ease-out),color .25s var(--ease-out),transform .2s var(--ease-out)}.ds-chip:hover{transform:scale(1.06)}.ds-col-I{--c:var(--I);--c-deep:var(--I-deep)}.ds-called,.ds-head{color:var(--ink);font-weight:700;background:radial-gradient(circle at 50% 42%,var(--c) 0 52%,var(--c-deep) 130%);box-shadow:inset 0 calc(var(--u)*-.35) calc(var(--u)*.6) rgba(0,0,0,.22),0 calc(var(--u)*.2) calc(var(--u)*.45) rgba(0,0,0,.18)}.ds-head{font-size:calc(var(--u)*2.5)}.ds-called::before,.ds-head::before{content:\"\";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 30% 22%,rgba(255,255,255,.85) 0 5%,rgba(255,255,255,0) 26%)}.ds-current{outline:calc(var(--u)*.3) solid #fff;outline-offset:calc(var(--u)*.18)}.ds-current::after{content:\"\";position:absolute;inset:calc(var(--u)*-.5);border-radius:50%;border:calc(var(--u)*.25) solid #fff;animation:ds-ring 1.8s var(--ease-out) infinite}@keyframes ds-ring{0%{transform:scale(.85);opacity:.9}100%{transform:scale(1.55);opacity:0}}@media (prefers-reduced-motion:reduce){.ds-current::after{display:none}}"
+    },
+    {
+      "name": "Sheet Buttons",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Dialog footer pills: ghost, primary on the theme edge, and danger.",
+      "html": "<div class=\"ds-sheet\"><button class=\"ds-sbtn ds-ghost\">Cancel</button><button class=\"ds-sbtn ds-primary\">Save</button><button class=\"ds-sbtn ds-danger\">Start over</button></div>",
+      "css": ":host{--u:8px;--B:#3cb4ff;--B-deep:#0b6aa8;--I:#ff5c78;--I-deep:#b81d3e;--N:#f3efe8;--N-deep:#6b647a;--G:#3bd98a;--G-deep:#0f7f45;--O:#ffab2e;--O-deep:#a85f00;--ink:#26135c;--accent:#5b2bd6;--edge:#3b1796;--chip-bg:rgba(46,6,92,.22);--idle:#ffd23f;--idle-deep:#c98f00;--ease-out:cubic-bezier(0.22,1,0.36,1);--ease-spring:cubic-bezier(0.34,1.56,0.64,1);font-family:Fredoka,\"Baloo Bhaijaan 2\",ui-rounded,system-ui,sans-serif}.ds-sheet{display:inline-flex;gap:10px;padding:22px 24px;border-radius:28px;background:#fff;color:#1d1433;box-shadow:0 30px 80px rgba(10,4,40,.45)}.ds-sbtn{height:46px;padding:0 22px;border:0;border-radius:999px;font:600 16px/1 inherit;font-family:inherit;cursor:pointer;transition:transform .16s var(--ease-out),box-shadow .16s var(--ease-out),background-color .2s var(--ease-out)}.ds-sbtn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.ds-ghost{background:#f1edf7;color:#2a2140}.ds-ghost:hover{background:#e4ddf0}.ds-primary{background:var(--accent);color:#fff;box-shadow:0 4px 0 var(--edge)}.ds-primary:hover{transform:translateY(-1px)}.ds-primary:active{transform:translateY(3px);box-shadow:0 1px 0 var(--edge)}.ds-danger{background:#d92d4b;color:#fff;box-shadow:0 4px 0 #8f1027}.ds-danger:hover{transform:translateY(-1px)}.ds-danger:active{transform:translateY(3px);box-shadow:0 1px 0 #8f1027}"
+    },
+    {
+      "name": "Sheet Controls",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Settings inputs: text field, switch row and the English/Arabic segmented control.",
+      "html": "<div class=\"ds-sheet\"><label class=\"ds-label\" for=\"g\">Gathering name</label><input id=\"g\" class=\"ds-field\" placeholder=\"Christmas Gathering at X\"><label class=\"ds-row\"><span><strong>Drumroll before each ball</strong><small>A short tumble of numbers before the reveal</small></span><input type=\"checkbox\" role=\"switch\" class=\"ds-switch\" checked></label><div class=\"ds-seg\"><label><input type=\"radio\" name=\"v\" checked><span>English</span></label><label><input type=\"radio\" name=\"v\"><span lang=\"ar\">العربية</span></label></div></div>",
+      "css": ":host{--u:8px;--B:#3cb4ff;--B-deep:#0b6aa8;--I:#ff5c78;--I-deep:#b81d3e;--N:#f3efe8;--N-deep:#6b647a;--G:#3bd98a;--G-deep:#0f7f45;--O:#ffab2e;--O-deep:#a85f00;--ink:#26135c;--accent:#5b2bd6;--edge:#3b1796;--chip-bg:rgba(46,6,92,.22);--idle:#ffd23f;--idle-deep:#c98f00;--ease-out:cubic-bezier(0.22,1,0.36,1);--ease-spring:cubic-bezier(0.34,1.56,0.64,1);font-family:Fredoka,\"Baloo Bhaijaan 2\",ui-rounded,system-ui,sans-serif}.ds-sheet{display:grid;gap:12px;width:360px;padding:24px 28px;border-radius:28px;background:#fff;color:#1d1433}.ds-label{font-size:14px;font-weight:600;letter-spacing:.02em;color:#5d5374}.ds-field{width:100%;box-sizing:border-box;height:48px;padding:0 14px;border-radius:14px;border:2px solid #e2dcec;background:#faf8fd;color:#1d1433;font:17px inherit;font-family:inherit;transition:border-color .2s,background-color .2s}.ds-field:hover{border-color:#cfc6de}.ds-field:focus{border-color:var(--accent);background:#fff;outline:none}.ds-field::placeholder{color:#6c6283}.ds-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #f0ecf5;cursor:pointer}.ds-row strong{display:block;font-size:17px;font-weight:600}.ds-row small{display:block;margin-top:2px;font-size:14px;color:#6d6484}.ds-switch{appearance:none;-webkit-appearance:none;flex:none;width:52px;height:32px;margin:0;border-radius:999px;background:#d9d2e5;position:relative;cursor:pointer;transition:background-color .22s var(--ease-out)}.ds-switch::after{content:\"\";position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(30,10,60,.25);transition:transform .22s var(--ease-out)}.ds-switch:checked{background:var(--accent)}.ds-switch:checked::after{transform:translateX(20px)}.ds-switch:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.ds-seg{display:grid;grid-template-columns:1fr 1fr;padding:4px;border-radius:14px;background:#ebe6f2}.ds-seg label{position:relative;cursor:pointer}.ds-seg input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}.ds-seg span{display:block;padding:10px;border-radius:10px;text-align:center;font-weight:600;color:#5d5374;transition:background-color .2s,color .2s,box-shadow .2s}.ds-seg span[lang=\"ar\"]{font-family:\"Baloo Bhaijaan 2\",inherit;line-height:1.1}.ds-seg input:checked+span{background:#fff;color:#1d1433;box-shadow:0 2px 8px rgba(30,10,60,.12)}.ds-seg label:hover span{color:#1d1433}.ds-seg input:focus-visible+span{outline:3px solid var(--accent);outline-offset:1px}"
+    },
+    {
+      "name": "Theme Tile",
+      "kind": "card",
+      "refersTo": "sheet",
+      "description": "Theme picker tile in settings: gradient swatch with three ball dots, accent border when chosen.",
+      "html": "<div class=\"ds-sheet\"><label class=\"ds-tile\"><input type=\"radio\" name=\"t\" checked><span class=\"ds-swatch ds-general\"><i style=\"background:#3cb4ff\"></i><i style=\"background:#ff5c78\"></i><i style=\"background:#ffab2e\"></i></span><span class=\"ds-tname\">General</span></label><label class=\"ds-tile\"><input type=\"radio\" name=\"t\"><span class=\"ds-swatch ds-nye\"><i style=\"background:#f6c94c\"></i><i style=\"background:#e9e4f7\"></i><i style=\"background:#f6c94c\"></i></span><span class=\"ds-tname\">New Year's Eve</span></label></div>",
+      "css": ":host{--u:8px;--B:#3cb4ff;--B-deep:#0b6aa8;--I:#ff5c78;--I-deep:#b81d3e;--N:#f3efe8;--N-deep:#6b647a;--G:#3bd98a;--G-deep:#0f7f45;--O:#ffab2e;--O-deep:#a85f00;--ink:#26135c;--accent:#5b2bd6;--edge:#3b1796;--chip-bg:rgba(46,6,92,.22);--idle:#ffd23f;--idle-deep:#c98f00;--ease-out:cubic-bezier(0.22,1,0.36,1);--ease-spring:cubic-bezier(0.34,1.56,0.64,1);font-family:Fredoka,\"Baloo Bhaijaan 2\",ui-rounded,system-ui,sans-serif}.ds-sheet{display:grid;grid-template-columns:repeat(2,160px);gap:10px;padding:24px;border-radius:28px;background:#fff}.ds-tile{position:relative;display:grid;gap:8px;padding:8px 8px 12px;border-radius:18px;border:2px solid #e6e0ef;cursor:pointer;transition:border-color .2s,transform .2s var(--ease-out)}.ds-tile:hover{transform:translateY(-2px)}.ds-tile input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}.ds-tile:has(input:checked){border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 22%,transparent)}.ds-tile:has(input:focus-visible){outline:3px solid var(--accent);outline-offset:2px}.ds-swatch{height:64px;border-radius:12px;display:flex;align-items:center;justify-content:center;gap:6px}.ds-swatch i{width:18px;height:18px;border-radius:50%;box-shadow:inset 0 -3px 5px rgba(0,0,0,.25)}.ds-general{background:linear-gradient(135deg,#5b2bd6,#ff4f8b)}.ds-nye{background:radial-gradient(120% 90% at 85% 0,rgba(246,201,76,.4),transparent 55%),linear-gradient(160deg,#0a0f36,#48196b)}.ds-tname{font-size:15px;font-weight:600;text-align:center;color:#2a2140}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Party Ball Machine",
+    "overview": "The caller is the bingo category played straight and at full craft: a glossy ball drops onto a bright party gradient, its board chip pops lit, and the whole room reads it from the sofa. Nothing in the genre is refused except its sloppiness. Tiny type, flat chips and dead buttons are the anti-references; Kahoot and Jackbox set the big-screen energy, Apple and Nintendo set the finish of every press and bounce.\n\nThe world is built from two colour systems that never trade jobs. Five column colours (B sky, I coral, N pearl, G green, O orange) live only on spheres: the call ball, the recent orbs, the called chips, the letter balls and the wordmark. Three themes (General, New Year's Eve, Christmas) own everything around them: the full-bleed gradient, the ink that numbers are set in, the accent and pressable edge of buttons, and the idle ball before the first draw. Swapping `data-theme` re-dresses the room without touching a single column colour.\n\nThe main screen is a television, not a web page: one viewport-derived unit sizes everything, nothing scrolls at 16:9, and every reading surface is kept clear of the ambient particles. The settings and restart dialogs are the one place the world turns light and compact, because only the caller reads them, at laptop distance.",
+    "keyCharacteristics": [
+      "Glossy spheres with a white number disc for every called number, coloured by column.",
+      "Full-bleed themed gradient with a quiet particle sky (bubbles, gold confetti, snow) masked off the board and controls.",
+      "Fredoka rounded type throughout, Baloo Bhaijaan 2 for Arabic, tabular figures for every number.",
+      "White pill Draw button with a pressable bottom edge in the theme's edge colour.",
+      "One spring moment, the draw; everything else eases out.",
+      "Light white sheet dialogs for settings and confirmation."
+    ],
+    "rules": [
+      {
+        "name": "The Column Owns the Colour Rule",
+        "body": "B, I, N, G and O colours appear only on spheres (call ball, orbs, called chips, letter balls, wordmark) and celebration bursts; buttons, text, trays and backgrounds take theme colours or white, never a column colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Theme Swaps the Room Rule",
+        "body": "A theme may change the gradient, ink, accent, edge, idle ball and chip fill, and nothing else; column colours and component shapes are identical in every theme.",
+        "section": "colors"
+      },
+      {
+        "name": "The Pearl Edge Rule",
+        "body": "The N pearl sphere always draws a grey ring (rgba 107,100,122,.35) between its white disc and its white shell, so the disc never dissolves.",
+        "section": "colors"
+      },
+      {
+        "name": "The Sofa Distance Rule",
+        "body": "Caller-screen type scales with the unit `--u` and never drops below a 13px floor; numbers are always tabular so the board grid holds still.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Family Rule",
+        "body": "Fredoka sets every Latin glyph and Baloo Bhaijaan 2 every Arabic one; no third face, no system display face.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Unit Rule",
+        "body": "Every caller-screen dimension is a multiple of `--u` (with pixel floors only for tap targets and minimum type); dialogs are the exception and use fixed pixels.",
+        "section": "layout"
+      },
+      {
+        "name": "The Gloss Recipe Rule",
+        "body": "A sphere is always three layers: a radial body (column colour to about 50%, deep colour at 118 to 130%), an inset bottom shade, and a specular dot at 30% 22%. A flat-filled circle is a chip waiting to be called, never a called number.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Pressable Edge Rule",
+        "body": "A solid, unblurred bottom edge belongs only to pill buttons that commit an action (Draw, sheet primary, restart danger), and it compresses on press; trays, chips, tiles and cards never get one.",
+        "section": "elevation"
+      },
+      {
+        "name": "The One Spring Rule",
+        "body": "Overshoot belongs to the draw alone (ball drop, disc punch, chip pop, newest orb); hovers, sheets, toasts and every other transition ease out without bounce.",
+        "section": "components"
+      },
+      {
+        "name": "The Clear Air Rule",
+        "body": "Ambient particles never cross a reading surface: the board, the controls, the recent strip and the header actions are masked out of the sky.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "**Do** put column colours only on spheres: the call ball, orbs, called chips, letter balls and the wordmark.",
+      "**Do** build every sphere from the gloss recipe: radial body to the deep variant, inset bottom shade, specular dot at 30% 22%.",
+      "**Do** size caller-screen elements in `--u` (`min(1vw, 1.64vh)`) and keep 16:9 free of scroll.",
+      "**Do** set every number in Fredoka with tabular figures, and Arabic in Baloo Bhaijaan 2.",
+      "**Do** mark a called chip with fill, gloss, ink colour and weight 700 together, never colour alone.",
+      "**Do** keep the solid bottom edge for pill buttons that commit an action, and compress it on press.",
+      "**Do** mask the particle sky off the board, controls, recent strip and header actions, and stop it under reduced motion."
+    ],
+    "donts": [
+      "**Don't** use a column colour for buttons, text, trays or backgrounds.",
+      "**Don't** let a theme change column colours, shapes or type; a theme changes the gradient, ink, accent, edge, idle ball and chip fill only.",
+      "**Don't** use `--ease-spring` or any overshoot outside the draw sequence.",
+      "**Don't** give the board tray, chips, theme tiles or sheets a hard offset shadow; that edge is a button affordance.",
+      "**Don't** put a small tracked label or kicker above the gathering name or the ball; section labels such as \"Last called\" stay sentence case at caption size.",
+      "**Don't** use emoji or font glyphs as icons; use the stroked SVG sprite.",
+      "**Don't** drop caller-screen type below 13px or let the N pearl disc lose its grey ring."
+    ]
+  }
+}
