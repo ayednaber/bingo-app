@@ -334,6 +334,9 @@ A translucent white tray (alpha .13) holding round chips. Uncalled: theme `--chi
 - **Icon** (fullscreen, settings): 4u veil circle.
 - **Sheet primary / ghost / danger**: 46px pills; primary in accent with a 4px edge, ghost in Sheet Tint, danger in #d92d4b with a #8f1027 edge.
 
+### Card Checker Sheet
+A wide light sheet (up to 980px) in two columns: card number, Check and the game tiles on the left; the checked card on the right, so the verdict is never below the fold on a TV. Game tiles show the shape as a 5×5 dot grid in the accent colour (a second example line at 45% for Diagonal). The card repeats the board's language: unlit numbers on white rounded squares, called numbers as glossy column balls, FREE in ink. A win rings the winning cells in a 3px accent outline and pops them in sequence (the draw's spring, reused for the one other moment of celebration); a near miss outlines the missing numbers with a dashed red ring. On screens narrower than 820px the columns stack and the sheet scrolls to the card after each check.
+
 ### Settings Sheet and Confirm Sheet
 White 28px sheets with a sticky head and foot (1px Sheet Rule above the foot). Inside: three theme tiles (64px gradient swatch, 2px border, accent border and 3px accent halo when checked); 48px text fields (2px border, accent border on focus); 52 by 32px switches (accent when on). Focus inside sheets is a 3px accent outline.
 

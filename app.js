@@ -21,7 +21,35 @@
     recentCount: 7,
     sky: true,
     keys: true,
+    pattern: 'line',
   };
+
+  /* Winning patterns. Cells are numbered 0-24, row by row; 12 is the FREE centre. */
+  const ROWS = [0, 1, 2, 3, 4].map((r) => [0, 1, 2, 3, 4].map((c) => r * 5 + c));
+  const COLS = [0, 1, 2, 3, 4].map((c) => [0, 1, 2, 3, 4].map((r) => r * 5 + c));
+  const DIAG_DOWN = [0, 6, 12, 18, 24];
+  const DIAG_UP = [20, 16, 12, 8, 4];
+  const ROW_NAMES = ['top row', 'second row', 'middle row', 'fourth row', 'bottom row'];
+  const lines = {
+    row: ROWS.map((cells, r) => ({ cells, label: `the ${ROW_NAMES[r]}` })),
+    col: COLS.map((cells, c) => ({ cells, label: `the ${LETTERS[c]} column` })),
+    diag: [
+      { cells: DIAG_DOWN, label: 'the diagonal from top left to bottom right' },
+      { cells: DIAG_UP, label: 'the diagonal from bottom left to top right' },
+    ],
+  };
+  const uniq = (a) => [...new Set(a)];
+  const PATTERNS = {
+    line: { name: 'Any line', sets: [...lines.row, ...lines.col, ...lines.diag], preview: [...ROWS[1], ...COLS[3]] },
+    row:  { name: 'Across', sets: lines.row, preview: ROWS[1] },
+    col:  { name: 'Down', sets: lines.col, preview: COLS[1] },
+    diag: { name: 'Diagonal', sets: lines.diag, preview: uniq([...DIAG_DOWN, ...DIAG_UP]), previewDim: DIAG_UP },
+    x:    { name: 'X', sets: [{ cells: uniq([...DIAG_DOWN, ...DIAG_UP]), label: 'the X' }] },
+    l:    { name: 'L', sets: [{ cells: uniq([...COLS[0], ...ROWS[4]]), label: 'the L' }] },
+    full: { name: 'Full card', sets: [{ cells: [...Array(25).keys()], label: 'the full card' }] },
+  };
+  const CARDS = window.BINGO_CARDS || {};
+  const cardNumbers = Object.keys(CARDS).map(Number).sort((a, b) => a - b);
 
 
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -39,6 +67,10 @@
     fullscreen: $('fullscreen'),
     confirm: $('confirm'), confirmText: $('confirm-text'),
     recentSub: $('recent-sub'), sky: $('sky'),
+    checker: $('checker'), openChecker: $('open-checker'), checkForm: $('check-form'),
+    cardInput: $('card-input'), cardHint: $('card-hint'), patterns: $('patterns'),
+    verdict: $('verdict'), verdictTitle: $('verdict-title'), verdictText: $('verdict-text'),
+    cardGrid: $('card-grid'),
   };
 
   /* ---------------- State ---------------- */
@@ -49,6 +81,7 @@
 
   const settings = { ...DEFAULTS, ...load(SETTINGS_KEY, {}) };
   if (!THEMES[settings.theme]) settings.theme = DEFAULTS.theme;
+  if (!PATTERNS[settings.pattern]) settings.pattern = DEFAULTS.pattern;
   // Older saves carried voice options; calls are no longer spoken.
   ['voice', 'lang', 'voiceName'].forEach((k) => delete settings[k]);
   const storedGame = load(GAME_KEY, { drawn: [] });
@@ -412,6 +445,159 @@
   el.confirm.addEventListener('click', (e) => { if (e.target === el.confirm) el.confirm.close('cancel'); });
   el.confirm.addEventListener('close', () => { if (el.confirm.returnValue === 'restart') restart(); el.confirm.returnValue = ''; });
 
+  /* ---------------- Card checker ---------------- */
+  const listWords = (items) => items.length < 2 ? items.join('')
+    : `${items.slice(0, -1).join(', ')} and ${items[items.length - 1]}`;
+  const ballName = (n) => `${colOf(n)} ${n}`;
+  let checkedCard = null;
+
+  function buildPatterns() {
+    const frag = document.createDocumentFragment();
+    for (const [key, p] of Object.entries(PATTERNS)) {
+      const tile = document.createElement('label');
+      tile.className = 'pattern-tile';
+      const input = document.createElement('input');
+      input.type = 'radio'; input.name = 'pattern'; input.value = key;
+      const shape = document.createElement('span');
+      shape.className = 'pattern-shape';
+      shape.setAttribute('aria-hidden', 'true');
+      const on = new Set(p.preview || p.sets[0].cells);
+      const dim = new Set(p.previewDim || []);
+      for (let i = 0; i < 25; i++) {
+        const dot = document.createElement('i');
+        if (on.has(i)) dot.className = dim.has(i) ? 'on dim' : 'on';
+        shape.appendChild(dot);
+      }
+      const name = document.createElement('span');
+      name.className = 'tile-name';
+      name.textContent = p.name;
+      tile.append(input, shape, name);
+      frag.appendChild(tile);
+    }
+    el.patterns.appendChild(frag);
+    el.patterns.addEventListener('change', (e) => {
+      if (e.target.name !== 'pattern') return;
+      settings.pattern = e.target.value;
+      saveSettings();
+      if (checkedCard) checkCard(checkedCard, false);
+    });
+  }
+
+  // Which cells of a card are covered, and how each of the game's shapes stands.
+  function judge(card, pattern) {
+    const cells = card.flat();
+    const marked = cells.map((n, i) => i === 12 || drawn.includes(n));
+    const results = PATTERNS[pattern].sets.map((set) => ({
+      ...set,
+      missing: set.cells.filter((i) => !marked[i]),
+    }));
+    const wins = results.filter((r) => r.missing.length === 0);
+    const closest = results.reduce((a, b) => (b.missing.length < a.missing.length ? b : a));
+    return { cells, marked, wins, closest };
+  }
+
+  function showEmptyCard(title, text) {
+    el.verdict.classList.remove('is-win');
+    el.verdict.classList.add('is-empty');
+    el.verdictTitle.textContent = title;
+    el.verdictText.textContent = text;
+    renderCard(Array(25).fill(0), [], new Set(), new Set(), false);
+  }
+
+  function checkCard(no, animate = true) {
+    const card = CARDS[no];
+    el.cardHint.classList.toggle('warn', !card);
+    if (!card) {
+      checkedCard = null;
+      showEmptyCard('No card checked', 'Check the number and try again.');
+      el.cardHint.textContent = `There's no card ${no}. The cards go from ${cardNumbers[0]} to ${cardNumbers[cardNumbers.length - 1]}.`;
+      el.cardInput.select();
+      return;
+    }
+    checkedCard = no;
+    el.cardHint.textContent = `Cards ${cardNumbers[0]} to ${cardNumbers[cardNumbers.length - 1]}. ${drawn.length} ${drawn.length === 1 ? 'ball' : 'balls'} called so far.`;
+    const game = PATTERNS[settings.pattern];
+    const { cells, marked, wins, closest } = judge(card, settings.pattern);
+    const won = wins.length > 0;
+    const winCells = new Set(wins.flatMap((w) => w.cells));
+    const needed = new Set(won ? [] : closest.missing);
+
+    el.verdict.classList.remove('is-empty');
+    el.verdict.classList.toggle('is-win', won);
+    if (won) {
+      el.verdictTitle.textContent = `Bingo! Card ${no} wins`;
+      el.verdictText.textContent = game.sets.length === 1 ? `${game.name} is complete.`
+        : wins.length > 2 ? `${game.name}: ${wins.length} lines are complete.`
+        : `${game.name}: ${listWords(wins.map((w) => w.label))} ${wins.length === 1 ? 'is' : 'are'} complete.`;
+    } else {
+      const left = closest.missing.map((i) => ballName(cells[i]));
+      el.verdictTitle.textContent = `Card ${no} has not won`;
+      el.verdictText.textContent = left.length > 6 ? `${game.name}: still ${left.length} numbers to go.`
+        : game.sets.length === 1 ? `${game.name}: still needs ${listWords(left)}.`
+        : `${game.name}: closest is ${closest.label}, which still needs ${listWords(left)}.`;
+    }
+    renderCard(cells, marked, winCells, needed, animate);
+    if (animate) el.verdict.scrollIntoView({ block: 'nearest', behavior: motionOK() ? 'smooth' : 'auto' });
+  }
+
+  function renderCard(cells, marked, winCells, needed, animate) {
+    const frag = document.createDocumentFragment();
+    for (const L of LETTERS) {
+      const head = document.createElement('span');
+      head.className = `mini card-head b-${L}`;
+      head.textContent = L;
+      head.setAttribute('aria-hidden', 'true');
+      frag.appendChild(head);
+    }
+    cells.forEach((n, i) => {
+      const cell = document.createElement('span');
+      const col = LETTERS[i % 5];
+      cell.className = 'card-cell';
+      cell.dataset.col = col;
+      cell.setAttribute('role', 'gridcell');
+      if (i === 12) {
+        cell.classList.add('is-free');
+        cell.textContent = 'FREE';
+        cell.setAttribute('aria-label', 'Free space');
+      } else if (n) {
+        cell.textContent = n;
+        cell.setAttribute('aria-label', `${col} ${n}, ${marked[i] ? 'called' : 'not called'}`);
+      }
+      if (marked[i] && i !== 12) cell.classList.add('is-called');
+      if (winCells.has(i)) {
+        cell.classList.add('is-win');
+        if (animate && motionOK()) cell.style.animationDelay = `${[...winCells].indexOf(i) * 45}ms`;
+      }
+      if (needed.has(i)) cell.classList.add('is-needed');
+      frag.appendChild(cell);
+    });
+    el.cardGrid.replaceChildren(frag);
+    el.cardGrid.classList.toggle('animate', animate);
+  }
+
+  function openChecker() {
+    el.patterns.querySelector(`input[value="${settings.pattern}"]`).checked = true;
+    el.cardInput.value = '';
+    el.cardHint.classList.remove('warn');
+    el.cardHint.textContent = `Cards ${cardNumbers[0]} to ${cardNumbers[cardNumbers.length - 1]}. Type the number printed on the card.`;
+    checkedCard = null;
+    showEmptyCard('No card checked yet', 'Type the card number and press Check. The card shows up here.');
+    el.checker.showModal();
+    el.cardInput.focus();
+  }
+
+  el.checkForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const no = Number(el.cardInput.value.replace(/\D/g, ''));
+    if (!no) { el.cardHint.classList.add('warn'); el.cardHint.textContent = 'Type the number printed on the card, like 214.'; el.cardInput.focus(); return; }
+    checkCard(no);
+    el.cardInput.select();
+  });
+  el.openChecker.addEventListener('click', openChecker);
+  $('close-checker').addEventListener('click', () => el.checker.close());
+  $('done-checker').addEventListener('click', () => el.checker.close());
+  el.checker.addEventListener('click', (e) => { if (e.target === el.checker) el.checker.close(); });
+
   /* ---------------- Top bar ---------------- */
   const canFullscreen = !!(root.requestFullscreen || root.webkitRequestFullscreen);
   if (!canFullscreen) el.fullscreen.hidden = true;
@@ -435,7 +621,7 @@
 
   document.addEventListener('keydown', (e) => {
     if (!settings.keys || e.altKey) return;
-    if (el.settings.open || el.confirm.open) return;
+    if (el.settings.open || el.confirm.open || el.checker.open) return;
     const t = e.target;
     if (t.closest?.('input, select, textarea, [contenteditable="true"]')) return;
     const onButton = t.tagName === 'BUTTON';
@@ -453,6 +639,7 @@
     else if (k === 'f') toggleFullscreen();
     else if (k === 's' || k === ',') { fillForm(); el.settings.showModal(); }
     else if (k === 'r') askRestart();
+    else if (k === 'c') { e.preventDefault(); openChecker(); }
   });
 
   /* ---------------- Sky: confetti, snow, bubbles, bursts ---------------- */
@@ -608,6 +795,7 @@
 
   /* ---------------- Boot ---------------- */
   buildBoard();
+  buildPatterns();
   paintBoard();
   setBall(current() || null);
   renderRecent(null);
