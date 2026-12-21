@@ -1,11 +1,11 @@
 ---
 version: 1
 slug: "bingo-app-improved-index-html"
-primary_target: "bingo-app-improved/index.html"
+primary_target: "index.html"
 related_targets: []
 ---
 
-# Surface brief: Bingo caller (bingo-app-improved/index.html)
+# Surface brief: Bingo caller (index.html)
 
 Scope: the whole caller screen plus its settings dialog and restart confirmation.
 Mode: Operate (shown on a TV across a living room; caller drives it from a laptop).
