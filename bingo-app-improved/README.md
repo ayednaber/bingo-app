@@ -32,7 +32,7 @@ The game is saved in the browser, so reloading the page doesn't lose the board.
 Open them with the gear button (or **S**). Every change applies immediately and is remembered.
 
 - **Theme**: New Year's Eve, Christmas or Game night.
-- **Gathering name**: e.g. "Christmas Gathering at the Haddads". Arabic names work too.
+- **Gathering name**: e.g. "Christmas Gathering". Arabic names work too.
 - **Drumroll before each ball**: a short tumble of numbers before the reveal.
 - **Last called strip** and how many balls it shows.
 - **Background animation**: confetti, snow or bubbles, depending on the theme.
