@@ -20,6 +20,7 @@ For the TV: cast or mirror the laptop, then press **F** (or the full-screen butt
 - **Undo**: takes back the last ball if it was drawn by mistake.
 - **Restart**: asks first, then clears the board for a new game.
 - **Last called**: the previous balls, so anyone who missed one can catch up.
+- **Check card**: when someone shouts bingo, type their card number to see if it won (see below).
 
 The game is saved in the browser, so reloading the page doesn't lose the board.
 
@@ -30,8 +31,20 @@ The game is saved in the browser, so reloading the page doesn't lose the board.
 | Space or Enter | Draw |
 | U, Backspace or Cmd/Ctrl+Z | Undo |
 | R | Restart (asks first) |
+| C | Check a card |
 | F | Full screen |
 | S | Settings |
+
+### Checking a card
+
+Press **Check card** (or **C**), pick the game being played, type the number printed on the card (201–230) and press **Check**. The card appears with its called numbers lit:
+
+- **Winner**: the winning line or shape is ringed.
+- **Not yet**: the closest line is shown, with the numbers it still needs outlined in red.
+
+Games: **Any line** (across, down or diagonal), **Across**, **Down**, **Diagonal** (either direction), **X** (both diagonals), **L** (the B column and the bottom row) and **Full card**. The centre square is always free.
+
+Checking a card never changes or clears the board; restart the game yourself when you're ready. The cards' numbers live in `cards.js`.
 
 ## Settings
 
@@ -50,7 +63,8 @@ Motion is reduced automatically when the system's "Reduce motion" setting is on.
 
 - `index.html`: page structure, settings and restart dialogs
 - `styles.css`: themes, layout, ball and board styling, animations
-- `app.js`: game logic, settings, keyboard, background effects
+- `app.js`: game logic, card checker, settings, keyboard, background effects
+- `cards.js`: the numbers on each printed card (No. 201–230)
 - `fonts/`: Fredoka (Latin) and Baloo Bhaijaan 2 (Arabic)
 - `classic/`: the original version of the app, still playable at https://ayednaber.github.io/bingo-app/classic/
 

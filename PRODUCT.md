@@ -23,6 +23,7 @@ Started as the family's New Year's Eve tradition and is now used for other gathe
 - Draw (starts the game on first press), undo last draw, restart; alert when all 75 are drawn.
 - Current call shown huge; recent calls strip (last few draws) so late arrivals catch up; full board marks every called number.
 - Keyboard controls so the caller can draw without aiming a mouse.
+- Card checker: the family plays with 30 printed cards (No. 201–230, stored in `cards.js`). When someone calls bingo, the caller types the card number and picks the game (any line, across, down, diagonal, X, L, full card); the app says whether it wins and shows the card with its called numbers. Checking never clears the board; the caller restarts when they choose.
 - Settings modal holding every option: theme, gathering name, drumroll, recent-calls strip, background animation, keyboard controls.
 - No spoken call-outs: the family tried reading calls aloud and chose to remove it; the caller announces numbers themselves.
 - Three themes: New Year's Eve, Christmas, General.
